@@ -1,0 +1,2 @@
+- bracu.cse230 - su24 - finals suggestions.pdf
+    - https://www.boracle.app/materials/55cc93db-233f-45be-9f08-972c71475dc8
